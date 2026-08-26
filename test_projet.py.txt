@@ -1,0 +1,8 @@
+# Test du projet Agro Fintech Niger
+def test_environnement():
+    print("🚀 Le projet agro_fintech_niger est bien en place !")
+    print("Prêt pour le développement de la logique Fintech et mobile.")
+
+if __name__ == "__main__":
+    test_environnement()
+
